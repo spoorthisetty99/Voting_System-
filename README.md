@@ -6,13 +6,13 @@ Users can vote for a cat or a dog from a web page, and the results are shown on 
 
 ---
 
-## What this app does
+## Architecture
 
-- Shows a voting page (Cat vs Dog)
-- Stores votes using Redis
-- A worker processes the votes
-- Results are saved in a database
-- Results are displayed on a result page
+A front-end web app in Python which lets you vote between two options
+A Redis which collects new votes
+A .NET worker which consumes votes and stores them in…
+A Postgres database backed by a Docker volume
+A Node.js web app which shows the results of the voting in real time
 
 ---
 Open the app
