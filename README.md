@@ -8,11 +8,11 @@ Users can vote for a cat or a dog from a web page, and the results are shown on 
 
 ## Architecture
 
-A front-end web app in Python which lets you vote between two options
-A Redis which collects new votes
-A .NET worker which consumes votes and stores them in…
-A Postgres database backed by a Docker volume
-A Node.js web app which shows the results of the voting in real time
+  -A front-end web app in Python which lets you vote between two options
+  -A Redis which collects new votes
+  -A .NET worker which consumes votes and stores them in…
+  -A Postgres database backed by a Docker volume
+  -A Node.js web app which shows the results of the voting in real time
 
 ---
 Open the app
